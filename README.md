@@ -13,7 +13,7 @@
 
 ### Quick Facts
 
-🧑‍💻 A little about me
+ About me
 
 > **I enjoy building things that are useful, not demos or just things that look impressive.**
 
@@ -50,7 +50,7 @@
   <img src="https://skillicons.dev/icons?i=aws,azure,vercel,github" />
 </p>
 
-`Railway` • `Aiven` • `GitHub Pages` • `EC2` • `S3` • `Lambda`
+`AWS` • `Azure` • `GitHub` 
 
 ### 🛠️ Tools
 <p>
